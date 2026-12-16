@@ -1511,3 +1511,14 @@ footer {
     margin-top: 0.35rem;
   }
 }
+
+.project-area {
+  color: var(--accent);
+  font: bold .8rem monospace;
+  letter-spacing: .1em;
+}
+.project-card:first-child {
+  grid-column: 1 / -1;
+  background: linear-gradient(110deg, var(--bg3), var(--bg2));
+}
+.project-card:first-child .project-desc { max-width: 74ch; }

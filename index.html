@@ -3,23 +3,23 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Anthony Zamora Martínez — titulado en ASIR y DAW, estudiante de ciberseguridad en CIPFP Cheste. Proyectos, experiencia y contacto.">
+<meta name="description" content="Portfolio de Anthony Zamora Martínez. Seis casos de investigación con Wazuh, triaje local con Python y proyectos de seguridad en IA.">
 <meta name="theme-color" content="#160f22">
-<title>anthlab · Sistemas y Ciberseguridad</title>
+<title>Anthony Zamora Martínez · Análisis SOC y seguridad en IA</title>
 <link rel="icon" type="image/x-icon" href="assets/images/favicon.ico?v=3">
 <link rel="icon" type="image/png" sizes="96x96" href="assets/images/favicon.png?v=3">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/images/favicon-32.png?v=3">
 <link rel="apple-touch-icon" sizes="180x180" href="assets/images/apple-touch-icon.png?v=3">
-<link rel="stylesheet" href="css/style.css?v=16">
+<link rel="stylesheet" href="css/style.css?v=17">
 </head>
 <body>
 
 
 <!-- NAV -->
 <nav id="navbar">
-  <a href="#home" class="nav-logo" aria-label="Anthlab, inicio">
+  <a href="#home" class="nav-logo" aria-label="anths3c, inicio">
     <img src="assets/images/favicon.png?v=3" alt="" width="40" height="40">
-    <span>anthlab<span class="brand-dot">.</span></span>
+    <span>anths3c<span class="brand-dot">.</span></span>
   </a>
   <ul class="nav-links">
     <li><a href="#projects">Proyectos</a></li>
@@ -32,7 +32,7 @@
     <li><a href="#contact">Contacto</a></li>
   </ul>
   <div class="nav-right">
-    <a href="https://github.com/anthlab" target="_blank" rel="noopener" class="nav-gh">GitHub ↗</a>
+    <a href="https://github.com/anths3c" target="_blank" rel="noopener" class="nav-gh">GitHub ↗</a>
   </div>
 </nav>
 
@@ -42,34 +42,28 @@
     <div class="hero-copy">
     <div class="hero-status">
       <span class="dot"></span>
-      Buscando prácticas <span class="status-location">/ Valencia</span>
+      Abierto a puestos SOC N1 <span class="status-location">/ Valencia</span>
     </div>
 
     <h1>
       <span class="name">Anthony</span><br>
       <span class="surname">Zamora Martínez<span class="name-dot">.</span></span>
     </h1>
-    <p class="hero-focus">Sistemas, redes y <span>ciberseguridad.</span></p>
+    <p class="hero-focus">Análisis SOC y <span>seguridad en IA.</span></p>
 
     <p class="hero-desc">
-      Soy Anthony, vivo en Valencia. He terminado ASIR y DAW y en octubre de 2026
-      empecé la especialización de ciberseguridad en CIPFP Cheste.
-      Busco unas prácticas para ganar experiencia en el sector.
+      Hago prácticas de ciberseguridad en Neural Ghost. En mi laboratorio investigo alertas con Wazuh y desarrollo un prototipo en Python para comprobar las respuestas de un modelo de IA frente a los registros originales.
     </p>
 
     <div class="hero-tech">
-      <span class="hero-tech-label">Tecnologías con las que he trabajado</span>
+      <span class="hero-tech-label">En mi laboratorio</span>
       <div class="hero-tags">
-        <span class="tag tag-green">Windows Server</span>
+        <span class="tag tag-green">Wazuh</span>
         <span class="tag tag-green">Linux</span>
-        <span class="tag tag-green">TCP/IP</span>
-        <span class="tag tag-green">Cisco IOS</span>
-        <span class="tag tag-gray">Python</span>
+        <span class="tag tag-green">Python</span>
         <span class="tag tag-gray">Bash</span>
-        <span class="tag tag-gray">JavaScript</span>
-        <span class="tag tag-gray">SOC</span>
-        <span class="tag tag-gray">SIEM</span>
-        <span class="tag tag-gray">EDR</span>
+        <span class="tag tag-gray">Docker</span>
+        <span class="tag tag-gray">Ollama</span>
       </div>
     </div>
 
@@ -82,15 +76,15 @@
 
     <figure class="hero-identity">
       <div class="identity-heading">
-        <span>anthlab</span>
+        <span>anths3c</span>
         <span class="identity-caption">Laboratorio personal</span>
       </div>
       <div class="profile-stage">
         <div class="profile-ring" aria-hidden="true"></div>
         <img src="assets/images/anthony-profile.png" alt="Anthony Zamora Martínez" width="853" height="1844" fetchpriority="high">
       </div>
-      <figcaption>Lo que aprendo, lo pongo en práctica.</figcaption>
-      <div class="identity-topics"><span>Sistemas</span><span>Redes</span><span>Seguridad</span></div>
+      <figcaption>Anthwatch · 6 casos documentados</figcaption>
+      <div class="identity-topics"><span>Detección</span><span>Triaje</span><span>IA</span></div>
     </figure>
   </div>
 </div>
@@ -101,34 +95,63 @@
     <h2 class="section-title">Proyectos</h2>
     <div class="section-line"></div>
   </div>
-  <div class="project-filters" role="group" aria-label="Filtrar proyectos por estado" hidden>
+  <div class="project-filters" role="group" aria-label="Filtrar proyectos por área" hidden>
     <button type="button" class="project-filter" data-project-filter="all" aria-pressed="true" aria-controls="projects-list">Todos</button>
-    <button type="button" class="project-filter" data-project-filter="completed" aria-pressed="false" aria-controls="projects-list">Completados</button>
-    <button type="button" class="project-filter" data-project-filter="development" aria-pressed="false" aria-controls="projects-list">En desarrollo</button>
+    <button type="button" class="project-filter" data-project-filter="SOC" aria-pressed="false" aria-controls="projects-list">SOC</button>
+    <button type="button" class="project-filter" data-project-filter="IA" aria-pressed="false" aria-controls="projects-list">IA</button>
+    <button type="button" class="project-filter" data-project-filter="Web" aria-pressed="false" aria-controls="projects-list">Web</button>
   </div>
   <p id="project-filter-status" class="project-filter-status" role="status" aria-live="polite" aria-atomic="true"></p>
   <div id="projects-list" class="projects-grid">
-    <div class="project-card reveal reveal-delay-1" data-status="completed">
-      <div class="project-top"><span class="project-icon">🔐</span><span class="coming-label">Completado</span></div>
-      <div class="project-title">Kit de herramientas de ciberseguridad</div>
-      <div class="project-desc">He creado cuatro herramientas para practicar JavaScript, redes y seguridad: un generador y un analizador de contraseñas, una herramienta de IP y subredes y un analizador de URLs. Todo funciona en el navegador, sin enviar los datos a servicios externos.</div>
-      <div class="project-tags"><span class="ptag">HTML</span><span class="ptag">CSS</span><span class="ptag">JavaScript</span><span class="ptag">Web Crypto</span></div>
-      <a class="project-link" href="projects/cybersecurity-toolkit/">Ver proyecto <span aria-hidden="true">→</span></a>
-    </div>
-    <div class="project-card reveal reveal-delay-2" data-status="development">
-      <div class="project-top"><span class="project-icon">📋</span><span class="coming-label">En desarrollo</span></div>
-      <div class="project-title">Analizador de logs para SOC</div>
-      <div class="project-desc">Estoy empezando un analizador de logs de autenticación en Python. El primer paso es estudiar cómo se registran los eventos y definir qué patrones revisar, antes de implementar la lectura y el análisis de los logs.</div>
-      <div class="project-tags"><span class="ptag">Python</span><span class="ptag">Logs</span><span class="ptag">SOC</span></div>
-      <a class="project-link" href="projects/soc-log-analyzer/">Ver proyecto <span aria-hidden="true">→</span></a>
-    </div>
-    <div class="project-card reveal reveal-delay-3" data-status="development">
-      <div class="project-top"><span class="project-icon" aria-hidden="true">🛡️</span><span class="coming-label">En desarrollo</span></div>
-      <div class="project-title">Anthwatch · Laboratorio SOC</div>
-      <div class="project-desc">Estoy preparando un laboratorio con Wazuh para practicar la detección y la investigación de alertas. El primer caso será revisar varios intentos fallidos de acceso por SSH y un acceso correcto posterior, documentando las evidencias y mi conclusión.</div>
-      <div class="project-tags"><span class="ptag">Wazuh</span><span class="ptag">SIEM</span><span class="ptag">Ubuntu Server</span><span class="ptag">VirtualBox</span><span class="ptag">SOC</span></div>
-      <a class="project-link" href="projects/anthwatch/">Ver proyecto <span aria-hidden="true">→</span></a>
-    </div>
+    <article class="project-card reveal" data-status="SOC">
+      <div class="project-top"><span class="project-area">SOC</span><span class="coming-label">6 casos</span></div>
+      <h3 class="project-title">Anthwatch · Laboratorio SOC</h3>
+      <p class="project-desc">Creé una regla para detectar un acceso SSH tras tres fallos. Al probarla, descubrí que faltaban eventos en Wazuh. Corregí la recogida de logs y repetí las pruebas.</p>
+      <div class="project-tags"><span class="ptag">Wazuh</span><span class="ptag">Ubuntu Server</span><span class="ptag">MITRE ATT&CK</span></div>
+      <a class="project-link" href="projects/anthwatch/">Ver la investigación <span aria-hidden="true">→</span></a>
+    </article>
+    <article class="project-card reveal" data-status="IA">
+      <div class="project-top"><span class="project-area">IA</span><span class="coming-label">Prototipo local</span></div>
+      <h3 class="project-title">Anthwatch Triage Agent</h3>
+      <p class="project-desc">Qwen3 clasifica eventos SSH sintéticos. Mi código en Python comprueba los identificadores contra los registros originales y calcula cuánto duró la secuencia.</p>
+      <div class="project-tags"><span class="ptag">Python</span><span class="ptag">Qwen3</span><span class="ptag">Ollama</span></div>
+      <a class="project-link" href="https://github.com/anths3c/anthwatch-triage-agent">Ver el código <span aria-hidden="true">↗</span></a>
+    </article>
+    <article class="project-card reveal" data-status="SOC">
+      <div class="project-top"><span class="project-area">SOC</span><span class="coming-label">Aplicación web</span></div>
+      <h3 class="project-title">Vigía</h3>
+      <p class="project-desc">Desarrollé una aplicación para investigar incidencias en dominios ficticios. La conecté a Wazuh y comparé las respuestas HTTP con las alertas de autenticación y de límite de solicitudes.</p>
+      <div class="project-tags"><span class="ptag">FastAPI</span><span class="ptag">SQLite</span><span class="ptag">Docker</span></div>
+      <a class="project-link" href="https://github.com/anths3c/vigia-anthwatch">Explorar Vigía <span aria-hidden="true">↗</span></a>
+    </article>
+    <article class="project-card reveal" data-status="IA">
+      <div class="project-top"><span class="project-area">IA</span><span class="coming-label">Apuntes</span></div>
+      <h3 class="project-title">AI Security</h3>
+      <p class="project-desc">Documento mi recorrido por TryHackMe con ejemplos de ciberseguridad y ejercicios sobre aprendizaje automático, redes neuronales y modelos de lenguaje.</p>
+      <div class="project-tags"><span class="ptag">TryHackMe</span><span class="ptag">ML</span><span class="ptag">LLM</span></div>
+      <a class="project-link" href="https://github.com/anths3c/ai-security">Leer los apuntes <span aria-hidden="true">↗</span></a>
+    </article>
+    <article class="project-card reveal" data-status="IA">
+      <div class="project-top"><span class="project-area">IA</span><span class="coming-label">En preparación</span></div>
+      <h3 class="project-title">NeuroForge</h3>
+      <p class="project-desc">Estoy preparando un primer experimento con PyTorch para reconocer dígitos escritos a mano y estudiar en qué ejemplos se equivoca la red.</p>
+      <div class="project-tags"><span class="ptag">Python</span><span class="ptag">PyTorch</span></div>
+      <a class="project-link" href="https://github.com/anths3c/neuroforge">Ver el plan del laboratorio <span aria-hidden="true">↗</span></a>
+    </article>
+    <article class="project-card reveal" data-status="Web">
+      <div class="project-top"><span class="project-area">Web</span><span class="coming-label">Interactivo</span></div>
+      <h3 class="project-title">Kit de ciberseguridad</h3>
+      <p class="project-desc">Cuatro utilidades para generar y analizar contraseñas, calcular subredes IPv4 y revisar URLs. Los datos se procesan en tu navegador.</p>
+      <div class="project-tags"><span class="ptag">JavaScript</span><span class="ptag">Web Crypto</span></div>
+      <a class="project-link" href="projects/cybersecurity-toolkit/">Probar las herramientas <span aria-hidden="true">→</span></a>
+    </article>
+    <article class="project-card reveal" data-status="SOC">
+      <div class="project-top"><span class="project-area">SOC</span><span class="coming-label">Diseño inicial</span></div>
+      <h3 class="project-title">Analizador de logs</h3>
+      <p class="project-desc">Estoy definiendo cómo agrupar registros de autenticación en Python para reconstruir una cronología por usuario e IP.</p>
+      <div class="project-tags"><span class="ptag">Python</span><span class="ptag">Linux</span></div>
+      <a class="project-link" href="projects/soc-log-analyzer/">Ver el alcance <span aria-hidden="true">→</span></a>
+    </article>
   </div>
 </section>
 
@@ -139,6 +162,17 @@
     <div class="section-line"></div>
   </div>
   <div class="exp-list reveal">
+    <div class="exp-item">
+      <span class="exp-role">Ciberseguridad en IA</span>
+      <div class="exp-meta"><span class="exp-company">Neural Ghost</span></div>
+      <div class="exp-right">
+        <span class="exp-period">2026 – Actualidad</span>
+        <span class="exp-type type-internship">Prácticas</span>
+      </div>
+      <ul class="exp-details">
+        <li>Formación en remoto sobre seguridad de sistemas de inteligencia artificial. He completado el módulo Building Blocks of AI de TryHackMe.</li>
+      </ul>
+    </div>
     <div class="exp-item">
       <span class="exp-role">Desarrollador web</span>
       <div class="exp-meta">
@@ -182,16 +216,16 @@
   </div>
   <div class="about-grid reveal">
     <div class="about-text">
-      <p>He completado dos <strong>Ciclos Formativos de Grado Superior (CFGS)</strong>: <strong>ASIR</strong>, centrado en sistemas y redes, y <strong>DAW</strong>, enfocado al desarrollo web. Hasta ahora he realizado prácticas tanto en sistemas como en desarrollo web.</p>
-      <p>En <strong>octubre de 2026</strong> empecé el <strong>Curso de Especialización en Ciberseguridad en Entornos de las Tecnologías de la Información en CIPFP Cheste</strong>. Busco unas prácticas donde pueda trabajar junto a un equipo de seguridad, aprender cómo investigan alertas y ayudar en las tareas del día a día.</p>
-      <p>También estoy preparando el <strong>CCNA</strong>. He terminado un <strong>kit de herramientas de ciberseguridad</strong> con cuatro utilidades para contraseñas, IP, subredes y URLs, todas en el navegador. Más adelante tengo previsto preparar <strong>CompTIA Security+ en 2027–2028</strong>.</p>
+      <p>Soy técnico superior en <strong>ASIR y DAW</strong> y curso la especialización en Ciberseguridad en el <strong>CIPFP Cheste</strong>.</p>
+      <p>En Anthwatch me encontré con una pregunta que cambió mi forma de investigar alertas. Si el servidor registró un acceso y el panel no lo muestra, ¿en qué punto se perdió el evento? Para averiguarlo comparé los registros de Linux con las alertas de Wazuh y repetí la prueba tras corregir la configuración.</p>
+      <p>Ahora aplico esa misma comprobación al triaje con IA. Quiero poder rastrear cada conclusión hasta el evento que la respalda.</p>
     </div>
     <div class="about-stats">
       <div class="stat-row"><span class="stat-label">ubicación</span><span class="stat-val">Valencia, España</span></div>
       <div class="stat-row"><span class="stat-label">formación</span><span class="stat-val">CFGS · ASIR + DAW</span></div>
-      <div class="stat-row"><span class="stat-label">objetivo</span><span class="stat-val">Ciberseguridad junior</span></div>
-      <div class="stat-row"><span class="stat-label">disponibilidad</span><span class="stat-val">Buscando prácticas</span></div>
-      <div class="stat-row"><span class="stat-label">github</span><span class="stat-val">github.com/anthlab</span></div>
+      <div class="stat-row"><span class="stat-label">objetivo</span><span class="stat-val">Analista SOC N1</span></div>
+      <div class="stat-row"><span class="stat-label">área de prácticas</span><span class="stat-val">Seguridad en IA</span></div>
+      <div class="stat-row"><span class="stat-label">github</span><span class="stat-val">github.com/anths3c</span></div>
     </div>
   </div>
 </section>
@@ -239,7 +273,7 @@
     <div class="skill-group"><div class="skill-group-label">Scripting y desarrollo</div><ul class="skill-list"><li>Python</li><li>Bash · PowerShell</li><li>PHP</li><li>HTML · CSS · JavaScript · React</li></ul></div>
     <div class="skill-group"><div class="skill-group-label">Bases de datos</div><ul class="skill-list"><li>MySQL</li><li>PostgreSQL</li></ul></div>
     <div class="skill-group"><div class="skill-group-label">Herramientas</div><ul class="skill-list"><li>Git · GitHub</li><li>Docker</li><li>Máquinas virtuales</li></ul></div>
-    <div class="skill-group"><div class="skill-group-label">Actualmente aprendiendo</div><ul class="skill-list"><li>CCNA 200-301</li><li>Análisis de logs</li><li>Fundamentos de operaciones SOC</li><li>Seguridad de sistemas y redes</li></ul></div>
+    <div class="skill-group"><div class="skill-group-label">Detección y triaje</div><ul class="skill-list"><li>Wazuh · SIEM</li><li>Correlación de eventos</li><li>Integridad de archivos (FIM)</li><li>MITRE ATT&amp;CK</li></ul></div>
   </div>
 </section>
 
@@ -251,14 +285,8 @@
   </div>
   <div class="certs-list reveal">
     <div class="cert-row">
-      <div class="cert-logo">🌐</div>
-      <div class="cert-info"><div class="cert-name">CCNA 200-301</div><div class="cert-issuer">Cisco · Cisco Certified Network Associate</div></div>
-      <div class="cert-progress-wrap"><span class="cert-badge badge-active">En curso</span></div>
-    </div>
-    <div class="cert-row">
-      <div class="cert-logo">🔐</div>
-      <div class="cert-info"><div class="cert-name">CompTIA Security+</div><div class="cert-issuer">CompTIA</div></div>
-      <div class="cert-progress-wrap"><span class="cert-badge badge-planned">Plan 2027–2028</span></div>
+      <div class="cert-info"><div class="cert-name">OSCP</div><div class="cert-issuer">OffSec · Offensive Security Certified Professional</div></div>
+      <div class="cert-progress-wrap"><span class="cert-badge badge-active">En preparación</span></div>
     </div>
   </div>
 </section>
@@ -273,17 +301,17 @@
     <div class="carousel-track-outer">
       <div class="carousel-track" id="carousel-track">
 
-        <a href="https://www.gartner.com/en/articles/top-cybersecurity-trends-2026" target="_blank" rel="noopener" class="blog-card">
-          <div class="blog-card-meta"><span class="blog-card-source">Gartner</span><span class="blog-card-date">Mar 2026</span></div>
-          <div class="blog-card-title">Principales tendencias de ciberseguridad para los CISO en 2026</div>
-          <div class="blog-card-desc">Lo elegí porque resume varios temas que quiero seguir mientras avanzo en ciberseguridad, especialmente resiliencia, identidad y el impacto de la IA en los equipos de seguridad.</div>
-          <span class="blog-card-tag">Tendencias del sector</span>
+        <a href="https://github.com/anths3c/anthwatch-soc-lab/blob/main/docs/hunts/001-ssh-y-sudo.md" class="blog-card">
+          <div class="blog-card-meta"><span class="blog-card-source">Anthwatch</span><span class="blog-card-date">Informe propio</span></div>
+          <div class="blog-card-title">¿Cuántos accesos hubo realmente?</div>
+          <div class="blog-card-desc">Investigué actividad de SSH y sudo y contrasté los identificadores de alerta para distinguir eventos distintos de documentos duplicados.</div>
+          <span class="blog-card-tag">Threat hunting</span>
         </a>
 
         <a href="https://ine.com/newsroom/ine-releases-top-5-network-security-trends-of-2026" target="_blank" rel="noopener" class="blog-card">
           <div class="blog-card-meta"><span class="blog-card-source">INE Security</span><span class="blog-card-date">Ene 2026</span></div>
           <div class="blog-card-title">Las 5 principales tendencias de seguridad de red en 2026</div>
-          <div class="blog-card-desc">Me interesa porque conecta la seguridad de red con temas que estoy estudiando para el CCNA, como segmentación, identidad, Zero Trust y automatización.</div>
+          <div class="blog-card-desc">Me interesa porque conecta la seguridad de red con temas que he trabajado en redes, como segmentación, identidad, Zero Trust y automatización.</div>
           <span class="blog-card-tag">Redes</span>
         </a>
 
@@ -335,13 +363,13 @@
   </div>
   <div class="contact-grid reveal">
     <div class="contact-intro">
-      <p>Busco <strong>prácticas de ciberseguridad</strong> y también estoy abierto a puestos junior relacionados con sistemas o redes.</p>
+      <p>Busco una oportunidad como <strong>analista SOC N1</strong>. Me interesa investigar alertas, mejorar reglas de detección y trabajar con equipos de respuesta a incidentes.</p>
       <br>
       <p>Si tu equipo tiene alguna oportunidad, puedes contactar conmigo por correo electrónico o LinkedIn. También puedes descargar mi CV a continuación.</p>
     </div>
     <div class="contact-links">
-      <a href="https://github.com/anthlab" target="_blank" rel="noopener" class="contact-link">
-        <span class="contact-link-icon">⌥</span><span class="contact-link-label">GitHub</span><span class="contact-link-val">github.com/anthlab</span>
+      <a href="https://github.com/anths3c" target="_blank" rel="noopener" class="contact-link">
+        <span class="contact-link-icon">⌥</span><span class="contact-link-label">GitHub</span><span class="contact-link-val">github.com/anths3c</span>
       </a>
       <a href="https://www.linkedin.com/in/anthony-zamora-mart%C3%ADnez-5382b9235" target="_blank" rel="noopener" class="contact-link">
         <span class="contact-link-icon">💼</span><span class="contact-link-label">LinkedIn</span><span class="contact-link-val">anthony-zamora-martínez</span>
@@ -357,7 +385,7 @@
 </section>
 
 <footer>
-  <span class="footer-text">anthlab · <span>sistemas y ciberseguridad</span> · valencia 2026</span>
+  <span class="footer-text">anths3c · <span>análisis SOC y seguridad en IA</span> · valencia 2026</span>
 </footer>
 
 <script src="js/main.js?v=3"></script>

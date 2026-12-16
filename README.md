@@ -1,29 +1,11 @@
-# anthlab.github.io
+# Anthony Zamora Martínez · Portfolio
 
-Mi portfolio personal: [anthlab.github.io](https://anthlab.github.io/)
+[Visitar la web](https://anths3c.github.io/anthlab.github.io/) · [Perfil de GitHub](https://github.com/anths3c)
 
-Soy Anthony, titulado en ASIR y DAW y residente en Valencia. En octubre de 2026 empecé el Curso de Especialización en Ciberseguridad en Entornos de las Tecnologías de la Información en CIPFP Cheste y actualmente estoy preparando el CCNA.
+Proyectos de análisis SOC y seguridad en IA. La página de [Anthwatch](projects/anthwatch/) resume cómo investigué un fallo de ingesta en Wazuh y enlaza las evidencias del [caso SSH](https://github.com/anths3c/anthwatch-soc-lab/blob/main/docs/casos/003-ssh-fallos-seguidos-de-exito.md).
 
-Esta web reúne mi experiencia, formación e intereses técnicos. Iré añadiendo proyectos y documentación a medida que los desarrolle, con especial atención a redes, administración de sistemas y ciberseguridad.
+La portada incluye el prototipo local de triaje con Qwen3, Vigía, AI Security, NeuroForge, el kit de ciberseguridad y el diseño del analizador de logs.
 
-## Tecnologías utilizadas
+## Desarrollo local
 
-HTML, CSS y JavaScript. Alojado en GitHub Pages.
-
-## Archivos
-
-- `index.html` — contenido y estructura de la página.
-- `css/style.css` — estilos y diseño responsive.
-- `js/main.js` — animaciones e interacciones.
-- `assets/` — imágenes y CV.
-- `projects/` — páginas individuales de los proyectos.
-
-## Proyectos
-
-- **Kit de herramientas de ciberseguridad — completado:** está en `projects/cybersecurity-toolkit/`. Incluye un generador y un analizador de contraseñas, una herramienta de IP y subredes y un analizador de URLs. Su README explica cómo funcionan y cómo ejecutar las pruebas.
-- **Anthwatch · Laboratorio SOC — en desarrollo:** está en `projects/anthwatch/`. Estoy preparando un laboratorio con Wazuh para practicar la investigación de alertas. La página recoge el montaje previsto, el primer caso SSH y cómo documentaré las investigaciones. La documentación técnica estará en [anthwatch-soc-lab](https://github.com/anthlab/anthwatch-soc-lab).
-- **Analizador de logs para SOC — en desarrollo:** está en `projects/soc-log-analyzer/`. Estoy empezando por estudiar los logs de autenticación y definir el alcance de una primera versión en Python. La página del proyecto recoge este punto de partida.
-
-## Contacto
-
-Puedes encontrar mis datos de contacto y descargar mi CV desde la web.
+Desde la raíz del repositorio, ejecuta `python -m http.server 8000` y abre [localhost](http://localhost:8000/). La web utiliza HTML, CSS y JavaScript sin compilación. Los enlaces internos son relativos para permitir el despliegue bajo la ruta del repositorio.
